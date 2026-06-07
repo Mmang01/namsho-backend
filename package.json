@@ -1,0 +1,9 @@
+{
+  "name": "namsho-backend",
+  "version": "1.0.0",
+  "description": "Vercel Serverless API for Namsho",
+  "main": "api/reset-password.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
